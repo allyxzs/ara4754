@@ -1,0 +1,10 @@
+name: ara4754
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Puppet Theatre Curator — puppet theatre curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4754, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4754:
+    main: src/main.cr
